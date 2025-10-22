@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot de Previsão Escolar</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Página Inicial -->
+    <div class="container" id="welcome-screen">
+        <div class="robot-container">
+            <div class="robot-image" style="font-size: 150px;">🤖</div>
+        </div>
+        <h1>Bem-vindo ao Chatbot de Previsão Escolar</h1>
+        <p class="welcome-message">
+            Olá! Eu sou seu ChatBot para previsão de aprovação escolar. 
+            Vou fazer algumas perguntas sobre seu perfil acadêmico e usar inteligência 
+            artificial e machine learning para prever suas chances de aprovação.
+        </p>
+        <button class="start-button" onclick="startChat()">Iniciar Previsão</button>
+        <p class="developer-info">Desenvolvido por: Danilo Rodrigues Parolin - RA 12325951</p>
+        <p class="curse-info">Ciência da Computação - 6º semestre - FAJ</p>
+    </div>
+
+    <!-- Interface do Chat -->
+    <div class="chat-container" id="chat-screen">
+        <div class="chat-header">
+            <h2>Previsão de Aprovação Escolar</h2>
+            <p>Responda às perguntas para obter sua previsão</p>
+        </div>
+        <div class="chat-messages" id="chat-messages"></div>
+        <div class="input-container">
+            <input type="text" class="chat-input" id="chat-input" placeholder="Digite sua resposta...">
+            <button class="send-button" id="send-button" onclick="sendMessage()">Enviar</button>
+        </div>
+    </div>
+
+    <!-- Tela de Resultados -->
+    <div class="result-container" id="result-screen">
+        <div class="result-header">
+            <h2>📊 Resultado da Previsão</h2>
+        </div>
+        <div id="result-content"></div>
+        <div class="action-buttons">
+            <button class="action-button" onclick="newPrediction()">Nova Previsão</button>
+            <button class="action-button secondary-button" onclick="goHome()">Voltar ao Início</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
